@@ -7,12 +7,12 @@
 	const formatCurrentPage = (element, currentPath) => {
 		if (!currentPath) return "";
 		if (currentPath.includes(element)) {
-			return "font-bold text-gray-800 no-underline dark:text-gray-100";
+			return "font-semibold text-ink dark:text-paper no-underline";
 		} else
-			return "text-gray-600 hover:text-gray-800 hover:text-underline dark:text-gray-400 hover:dark:text-gray-100";
+			return "text-ink-400 hover:text-brass dark:text-paper/60 hover:dark:text-brass";
 	};
 
-	let currentClasses = "bg-gray-100 dark:bg-stone-800";
+	let currentClasses = "bg-paper dark:bg-ink-900";
 	let isMenuClosed = true;
 
 	const toggleMenu = () => {
@@ -23,15 +23,15 @@
 
 <header
 	id="header"
-	class="flex flex-col w-full z-20 top-0 dark:text-gray-100 {currentClasses}"
+	class="flex flex-col w-full z-20 top-0 dark:text-paper {currentClasses}"
 >
 	<div
-		class="w-full h-full md:max-w-4xl mx-auto flex flex-wrap items-end justify-center sm:justify-between mt-0 pt-[0.8rem]"
+		class="w-full h-full md:max-w-6xl mx-auto flex flex-wrap items-end justify-center sm:justify-between mt-0 pt-[0.8rem] px-3 lg:px-8"
 	>
 		<div class="pl-3 lg:pl-7 flex flex-row z-0">
 			<a href="/" class="hover:no-underline">
 				<h1
-					class="my-0 text-gray-800 dark:text-gray-100 text-4xl lg:text-4xl no-underline hover:no-underline font-extrabold font-sans"
+					class="my-0 text-ink dark:text-paper font-serif font-light text-xl lg:text-2xl no-underline hover:no-underline tracking-wide"
 					href="/"
 				>
 					{siteTitle}
@@ -52,7 +52,7 @@
 				</div>
 				<div class="hidden lg:block">
 					<ul
-						class="justify-end flex flex-row items-center  list-none px-5 bg-gray-100 dark:bg-stone-800"
+						class="justify-end flex flex-row items-center  list-none px-5 bg-paper dark:bg-ink-900"
 					>
 						{#each navItems as item}
 							<!-- content here -->
@@ -78,12 +78,12 @@
 	</div>
 
 	<div
-		class="w-full flex-grow lg:items-center lg:w-auto hidden lg:block mt-2 lg:mt-0 bg-gray-100 md:bg-transparent z-20 {currentClasses}"
+		class="w-full flex-grow lg:items-center lg:w-auto hidden lg:block mt-2 lg:mt-0 bg-paper md:bg-transparent z-20 {currentClasses}"
 		class:hidden={isMenuClosed}
 		id="nav-content"
 	>
 		<ul
-			class="lg:hidden justify-end flex-1 items-center  list-none bg-gray-100 dark:bg-stone-800"
+			class="lg:hidden justify-end flex-1 items-center  list-none bg-paper dark:bg-ink-900"
 		>
 			{#each navItems as item}
 				<!-- content here -->
