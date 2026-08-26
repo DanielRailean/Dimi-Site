@@ -25,10 +25,10 @@
 </script>
 
 <div>
-	<div class="min-h-[100vh] min-w-full bg-stone-100 dark:bg-stone-800 pb-10 cool-bg">
+	<div class="min-h-[100vh] min-w-full bg-paper dark:bg-ink-900 pb-10">
 		<ProgressBar/>
 		<Header />
-		<div class="container w-full max-w-4xl mx-auto pt-12 pb-16 px-3 lg:px-8">
+		<div class="w-full pt-8 lg:pt-10">
 			{#key data.path}
 				<main id="main" tabindex="-1" in:fade={transitionIn} out:fade={transitionOut}>
 					<slot />
